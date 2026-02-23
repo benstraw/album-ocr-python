@@ -1,0 +1,42 @@
+[
+  {
+    "filename": "1955_sample_Page-01.jpg",
+    "path": "1955-sample-trip/1955_sample_Page-01.jpg",
+    "blocks": [
+      {
+        "bbox": [
+          0,
+          0,
+          1800,
+          1200
+        ],
+        "text": "Trip to Florida, 1955\nLouise at the beach"
+      }
+    ],
+    "full_text": "Trip to Florida, 1955\nLouise at the beach",
+    "captions": [
+      "Trip to Florida, 1955\nLouise at the beach"
+    ],
+    "caption_text": "Trip to Florida, 1955\nLouise at the beach"
+  },
+  {
+    "filename": "1955_sample_Page-02.jpg",
+    "path": "1955-sample-trip/1955_sample_Page-02.jpg",
+    "blocks": [
+      {
+        "bbox": [
+          0,
+          0,
+          1800,
+          1200
+        ],
+        "text": "November, 1949\nMaine coast drive"
+      }
+    ],
+    "full_text": "November, 1949\nMaine coast drive",
+    "captions": [
+      "November, 1949\nMaine coast drive"
+    ],
+    "caption_text": "November, 1949\nMaine coast drive"
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "type": "album",
+    "album": "1949-sample-trip",
+    "album_title": "1949 Sample Trip",
+    "album_url_slug": "1949-sample-trip",
+    "album_path": "1949-sample-trip/",
+    "searchable_text": "1949 Sample Trip"
+  },
+  {
+    "type": "page",
+    "album": "1949-sample-trip",
+    "album_title": "1949 Sample Trip",
+    "album_url_slug": "1949-sample-trip",
+    "page_filename": "1949_sample_Page-01.jpg",
+    "page_path": "1949-sample-trip/1949_sample_Page-01.jpg",
+    "image_index": 0,
+    "captions": [
+      "Trip to Florida, 1955\nLouise at the beach"
+    ],
+    "searchable_text": "Trip to Florida, 1955\nLouise at the beach 1949_sample_Page-01.jpg"
+  },
+  {
+    "type": "page",
+    "album": "1949-sample-trip",
+    "album_title": "1949 Sample Trip",
+    "album_url_slug": "1949-sample-trip",
+    "page_filename": "1949_sample_Page-02.jpg",
+    "page_path": "1949-sample-trip/1949_sample_Page-02.jpg",
+    "image_index": 1,
+    "captions": [
+      "November, 1949\nMaine coast drive"
+    ],
+    "searchable_text": "November, 1949\nMaine coast drive 1949_sample_Page-02.jpg"
+  },
+  {
+    "type": "album",
+    "album": "1955-sample-trip",
+    "album_title": "1955 Sample Trip",
+    "album_url_slug": "1955-sample-trip",
+    "album_path": "1955-sample-trip/",
+    "searchable_text": "1955 Sample Trip"
+  },
+  {
+    "type": "page",
+    "album": "1955-sample-trip",
+    "album_title": "1955 Sample Trip",
+    "album_url_slug": "1955-sample-trip",
+    "page_filename": "1955_sample_Page-01.jpg",
+    "page_path": "1955-sample-trip/1955_sample_Page-01.jpg",
+    "image_index": 0,
+    "captions": [
+      "Trip to Florida, 1955\nLouise at the beach"
+    ],
+    "searchable_text": "Trip to Florida, 1955\nLouise at the beach 1955_sample_Page-01.jpg"
+  },
+  {
+    "type": "page",
+    "album": "1955-sample-trip",
+    "album_title": "1955 Sample Trip",
+    "album_url_slug": "1955-sample-trip",
+    "page_filename": "1955_sample_Page-02.jpg",
+    "page_path": "1955-sample-trip/1955_sample_Page-02.jpg",
+    "image_index": 1,
+    "captions": [
+      "November, 1949\nMaine coast drive"
+    ],
+    "searchable_text": "November, 1949\nMaine coast drive 1955_sample_Page-02.jpg"
+  }
+]
